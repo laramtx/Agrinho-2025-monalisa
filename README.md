@@ -1,1 +1,11 @@
 # Agrinho-2025-monalisa
+#agrinho2025 | 
+
+funcionamento:
+um rosto com semelhança a uma área urbana,em questão a mona Lisa, as cores lembram a cidade,uma rua ou entao um predio
+
+objetivo: analisar o rosto e ver oque lembra
+
+referências:alura 
+
+https://editor.p5js.org/lara.caires.dias/sketches/OVW83jdEC
